@@ -1,0 +1,7 @@
+body { overflow-y: scroll; }
+a { text-decoration: none; }
+
+.logo img { width: 60px; margin: 0px 7px 10px 0px; }
+
+ul { list-style: none; padding: 0px; }
+ul li::before { content: "\2713\0020"; }
